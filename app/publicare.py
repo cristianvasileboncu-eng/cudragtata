@@ -191,7 +191,9 @@ def publica_element(vid, cand_local):
     este_video = v["fisier"].endswith(".mp4")
     zi = cand_local.date().isoformat()
     text = legenda(v["categorie"], v["titlu"], v["descriere"], cfg.get("site", "cudragtata.ro"), seed=v["fingerprint"])
-    platforme = [p for p in PLATFORME if este_video or p != "youtube"]   # YouTube nu primește poze
+    # doar platformele alese în config.json → "publicare" → "platforme" (implicit toate trei)
+    alese = pub.get("platforme", list(PLATFORME))
+    platforme = [p for p in PLATFORME if p in alese and (este_video or p != "youtube")]   # YouTube nu primește poze
     buf = Buffer() if real else None
     url = v["cloud_url"]
     rezultate = {}

@@ -90,6 +90,9 @@ def main(argv):
                 print(f"  #{v['id']} {v['titlu']} → {p['platforma']}: {p['status']} {p['programat_la'] or ''} {p['mesaj'] or ''}")
         if any(p["status"] == "eroare" for v in rez for p in baza.postari_video(v["id"])):
             sys.exit(2)
+    elif cmd == "muzica":
+        from .muzica_auto import ruleaza
+        ruleaza()
     elif cmd == "auto":
         from .automat import Automat
         Automat().ruleaza_blocant()

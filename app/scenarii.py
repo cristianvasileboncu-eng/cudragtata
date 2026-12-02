@@ -138,7 +138,8 @@ JOCURI = [_ghicitoare, _numarat, _socoteala, _litera]
 CATEGORII = {"poveste": _poveste, "sfat": _sfat}
 
 
-def construieste(categorie, exista_fp, folosite_recent=(), teme_recente=(), seed=None, incercari=300):
+def construieste(categorie, exista_fp, folosite_recent=(), teme_recente=(), seed=None, incercari=300,
+                 folosiri_teme=None):
     """Alege cea mai „proaspătă” combinație care nu a mai fost folosită.
 
     exista_fp(fp) -> True dacă video-ul a mai fost făcut.
@@ -163,6 +164,9 @@ def construieste(categorie, exista_fp, folosite_recent=(), teme_recente=(), seed
             scor += 5
         if sc.get("stil") == "v2" and sc["tema"] in teme[:12]:
             scor += 20
+        # un text revine abia după ce au ieșit toate celelalte (cel mai puțin folosit câștigă)
+        if folosiri_teme and sc["categorie"] == "text":
+            scor += 100 * folosiri_teme.get(sc["tema"], 0)
         if best is None or scor < best_scor:
             best, best_scor = sc, scor
             if scor == 0:
@@ -215,8 +219,12 @@ CATEGORII["reclama"] = _v2("reclama")
 
 # ---------------------------------------------------------------- V3: doar text + muzică
 def _text(rng):
+    import datetime
     from . import continut_text as T
-    s = rng.choice(T.TEXTE)
+    luna = datetime.date.today().month
+    # textele cu "luni" (ex. de iarnă) ies doar în lunile lor
+    disponibile = [t for t in T.TEXTE if not t.get("luni") or luna in t["luni"]]
+    s = rng.choice(disponibile)
     ci = rng.randrange(len(T.CTA_TEXT))
     imagini = s["imagini"][:]
     rng.shuffle(imagini)

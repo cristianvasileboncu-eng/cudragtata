@@ -34,9 +34,11 @@ def imagine_fundal(cheie, rng):
     toate = sorted(f for f in glob.glob(os.path.join(d, "*")) if f.lower().endswith((".jpg", ".jpeg", ".png", ".webp")))
     proprii = [f for f in toate if os.path.splitext(os.path.basename(f))[0] not in SITE]
     potrivite = sorted(glob.glob(os.path.join(d, f"{cheie}.*")))
-    # imaginile tale (cu eroii) au prioritate; cele de pe site apar mai rar
+    # imaginile tale (cu eroii) au prioritate; cele de pe site apar mai rar.
+    # Dintre ale tale iese cea folosită de cele mai puține ori (pozele noi ies primele).
     if proprii and rng.random() < 0.8:
-        return rng.choice(proprii)
+        from .rotatie import alege
+        return alege(proprii, "fundaluri", rng)
     fis = potrivite or toate
     return rng.choice(fis) if fis else None
 
@@ -271,7 +273,9 @@ class RandareV2(Randare):
                 vol = self.cfg.get("video", {}).get("volum_muzica_fara_voce", 0.9)
             from .voce import durata as _d
             dtot = _d(brut)
-            self._ffmpeg(["-i", brut, "-stream_loop", "-1", "-i", rng.choice(muzica), "-filter_complex",
+            from .rotatie import alege
+            melodie = alege(muzica, "muzica", rng)  # melodiile noi ies primele
+            self._ffmpeg(["-i", brut, "-stream_loop", "-1", "-i", melodie, "-filter_complex",
                           f"[1:a]volume={vol},afade=t=in:st=0:d=1,afade=t=out:st={max(0, dtot - 1.8):.2f}:d=1.8[m];"
                           f"[0:a][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[a]",
                           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",

@@ -31,16 +31,8 @@
       "15:00",
       "20:00"
     ],
-    "poze": [
-      "poza_poster",
-      "poza_sfat",
-      "poza_joc"
-    ],
-    "ore_poze": [
-      "08:30",
-      "12:30",
-      "18:00"
-    ],
+    "poze": [],
+    "ore_poze": [],
     "ora_generare": "00:00"
   },
   "publicare": {
@@ -58,7 +50,10 @@
       ]
     },
     "marcheaza_ai": true,
-    "sterge_din_cloudinary_dupa_zile": 3
+    "sterge_din_cloudinary_dupa_zile": 3,
+    "platforme": [
+      "tiktok"
+    ]
   },
   "pastreaza_video_local_zile": 14,
   "copie_in_galerie": "",

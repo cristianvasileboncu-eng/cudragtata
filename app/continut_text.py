@@ -176,6 +176,10 @@ TEXTE = [
                "Și o comunitate de tați care nu renunță."]},
 ]
 
+# Textele noi (decembrie 2026) sunt în continut_text_2.py
+from .continut_text_2 import TEXTE_NOI as _NOI
+TEXTE = TEXTE + _NOI
+
 CTA_TEXT = [
     "Departe, dar tot tata.  ❤  cudragtata.ro",
     "Trimite-l unui tată care are nevoie azi.",

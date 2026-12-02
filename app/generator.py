@@ -19,7 +19,7 @@ def genereaza(categorie, slot=None, zi=None, progres=lambda p, m: None):
     try:
         cfg = config()
         comp, teme = baza.componente_recente(30)
-        sc = construieste(categorie, baza.exista_fp, comp, teme)
+        sc = construieste(categorie, baza.exista_fp, comp, teme, folosiri_teme=baza.folosiri_teme(categorie))
         zi = zi or baza.azi()
         nume = f"{zi}_{'s%d' % slot if slot is not None else 'manual'}_{categorie}_{sc['fingerprint']}.mp4"
         cale = os.path.join(VIDEO, nume)

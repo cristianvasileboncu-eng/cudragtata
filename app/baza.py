@@ -65,6 +65,13 @@ def componente_recente(n=30):
     return comp, teme
 
 
+def folosiri_teme(categorie="text"):
+    """De câte ori a ieșit fiecare temă, din toată istoria."""
+    with conectare() as c:
+        rows = c.execute("SELECT tema, COUNT(*) AS n FROM video WHERE categorie=? GROUP BY tema", (categorie,)).fetchall()
+    return {r["tema"]: r["n"] for r in rows}
+
+
 def adauga_video(sc, fisier, durata, voce, slot=None, zi=None):
     with conectare() as c:
         cur = c.execute(
