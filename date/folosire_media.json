@@ -1,23 +1,25 @@
 {
  "fundaluri": {
-  "eroi_01.jpg": 4,
-  "eroi_02.jpg": 4,
+  "eroi_01.jpg": 5,
+  "eroi_02.jpg": 5,
   "eroi_09.jpg": 5,
-  "eroi_10.jpg": 4,
-  "eroi_11.jpg": 4,
-  "eroi_12.jpg": 4,
+  "eroi_10.jpg": 5,
+  "eroi_11.jpg": 6,
+  "eroi_12.jpg": 5,
   "eroi_13.jpg": 5,
-  "eroi_14.jpg": 5,
-  "eroi_15.jpg": 4,
+  "eroi_14.jpg": 6,
+  "eroi_15.jpg": 5,
   "eroi_16.jpg": 5,
-  "eroi_17.jpg": 4,
+  "eroi_17.jpg": 6,
   "eroi_18.jpg": 5,
-  "eroi_19.jpg": 5,
+  "eroi_19.jpg": 6,
   "eroi_20.jpg": 5
  },
  "muzica": {
   "alex-morgan-calm-piano-541028.mp3": 3,
   "apalonbeats-calm-piano-576269.mp3": 3,
+  "auto_chopin-nocturne-no-2-in-e-flat-major-op-9.mp3": 1,
+  "auto_frederic-chopin-nocturne-no-2-in-e-flat-major-op-55.mp3": 2,
   "leberch-calm-piano-586711.mp3": 3,
   "surprising_media-relaxing-piano-ambient-358379.mp3": 3
  }
