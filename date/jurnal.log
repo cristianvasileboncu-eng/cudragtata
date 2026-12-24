@@ -684,3 +684,19 @@
 2026-12-23 12:31:09 [INFO] #105 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-23 12:31:09 [INFO] Rulare terminată: 3 materiale pentru 2026-12-23.
 2026-12-23 14:53:14 [INFO] Rulare terminată: 3 materiale pentru 2026-12-23.
+2026-12-24 12:28:53 [INFO] Generez: 15 minute (text, bc726cb6c4906e90)
+2026-12-24 12:29:30 [INFO] Video #118 gata: 2026-12-24_s0_text_bc726cb6c4906e90.mp4 (23.6s, voce: fără voce (text + muzică), 37s de lucru)
+2026-12-24 12:29:30 [INFO] Generez: Ghicitoarea zilei (text, b10e199223c2cc4a)
+2026-12-24 12:30:01 [INFO] Video #119 gata: 2026-12-24_s1_text_b10e199223c2cc4a.mp4 (20.4s, voce: fără voce (text + muzică), 31s de lucru)
+2026-12-24 12:30:01 [INFO] Generez: Mai sunt cinci somnuri (text, 3164666970cac52d)
+2026-12-24 12:30:33 [INFO] Video #120 gata: 2026-12-24_s2_text_3164666970cac52d.mp4 (20.4s, voce: fără voce (text + muzică), 32s de lucru)
+2026-12-24 12:30:36 [INFO] #118 încărcat în Cloudinary.
+2026-12-24 12:30:36 [ERROR] #118 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 12:30:38 [INFO] #119 încărcat în Cloudinary.
+2026-12-24 12:30:38 [ERROR] #119 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 12:30:40 [INFO] #120 încărcat în Cloudinary.
+2026-12-24 12:30:40 [ERROR] #120 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 12:30:41 [INFO] #106 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-24 12:30:41 [INFO] #107 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-24 12:30:42 [INFO] #108 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-24 12:30:42 [INFO] Rulare terminată: 3 materiale pentru 2026-12-24.
