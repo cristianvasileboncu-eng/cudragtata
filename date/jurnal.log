@@ -700,3 +700,19 @@
 2026-12-24 12:30:41 [INFO] #107 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-24 12:30:42 [INFO] #108 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-24 12:30:42 [INFO] Rulare terminată: 3 materiale pentru 2026-12-24.
+2026-12-24 14:57:04 [WARN] Fișierul pentru #118 lipsește și nu e publicat – îl refac.
+2026-12-24 14:57:04 [INFO] Generez: Joacă de departe (text, 8ce1b4bd3c4543fc)
+2026-12-24 14:57:41 [INFO] Video #121 gata: 2026-12-24_s0_text_8ce1b4bd3c4543fc.mp4 (23.4s, voce: fără voce (text + muzică), 37s de lucru)
+2026-12-24 14:57:41 [WARN] Fișierul pentru #119 lipsește și nu e publicat – îl refac.
+2026-12-24 14:57:41 [INFO] Generez: Poarta de îmbarcare (text, 26ecd566918fdeeb)
+2026-12-24 14:58:11 [INFO] Video #122 gata: 2026-12-24_s1_text_26ecd566918fdeeb.mp4 (20.3s, voce: fără voce (text + muzică), 30s de lucru)
+2026-12-24 14:58:11 [WARN] Fișierul pentru #120 lipsește și nu e publicat – îl refac.
+2026-12-24 14:58:12 [INFO] Generez: Ghicitoarea zilei (text, b3c7b7fa76ec602b)
+2026-12-24 14:58:42 [INFO] Video #123 gata: 2026-12-24_s2_text_b3c7b7fa76ec602b.mp4 (20.4s, voce: fără voce (text + muzică), 31s de lucru)
+2026-12-24 14:58:43 [INFO] #121 încărcat în Cloudinary.
+2026-12-24 14:58:43 [ERROR] #121 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 14:58:45 [INFO] #122 încărcat în Cloudinary.
+2026-12-24 14:58:45 [ERROR] #122 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 14:58:46 [INFO] #123 încărcat în Cloudinary.
+2026-12-24 14:58:46 [ERROR] #123 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-24 14:58:46 [INFO] Rulare terminată: 3 materiale pentru 2026-12-24.
