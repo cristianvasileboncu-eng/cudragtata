@@ -716,3 +716,19 @@
 2026-12-24 14:58:46 [INFO] #123 încărcat în Cloudinary.
 2026-12-24 14:58:46 [ERROR] #123 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
 2026-12-24 14:58:46 [INFO] Rulare terminată: 3 materiale pentru 2026-12-24.
+2026-12-25 12:31:37 [INFO] Generez: Valiza din hol (text, 3690049aaf701d68)
+2026-12-25 12:32:03 [INFO] Video #124 gata: 2026-12-25_s0_text_3690049aaf701d68.mp4 (20.4s, voce: fără voce (text + muzică), 26s de lucru)
+2026-12-25 12:32:03 [INFO] Generez: Apelul ratat (text, 863b5478d2bb8d7b)
+2026-12-25 12:32:28 [INFO] Video #125 gata: 2026-12-25_s1_text_863b5478d2bb8d7b.mp4 (20.4s, voce: fără voce (text + muzică), 25s de lucru)
+2026-12-25 12:32:28 [INFO] Generez: Noapte bună, prin telefon (text, 4913536aef36e175)
+2026-12-25 12:32:57 [INFO] Video #126 gata: 2026-12-25_s2_text_4913536aef36e175.mp4 (22.3s, voce: fără voce (text + muzică), 29s de lucru)
+2026-12-25 12:32:58 [INFO] #124 încărcat în Cloudinary.
+2026-12-25 12:32:59 [ERROR] #124 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 12:33:00 [INFO] #125 încărcat în Cloudinary.
+2026-12-25 12:33:00 [ERROR] #125 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 12:33:02 [INFO] #126 încărcat în Cloudinary.
+2026-12-25 12:33:02 [ERROR] #126 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 12:33:03 [INFO] #109 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-25 12:33:03 [INFO] #110 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-25 12:33:04 [INFO] #111 șters din Cloudinary (economisim spațiul gratuit).
+2026-12-25 12:33:04 [INFO] Rulare terminată: 3 materiale pentru 2026-12-25.
