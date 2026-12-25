@@ -732,3 +732,19 @@
 2026-12-25 12:33:03 [INFO] #110 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-25 12:33:04 [INFO] #111 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-25 12:33:04 [INFO] Rulare terminată: 3 materiale pentru 2026-12-25.
+2026-12-25 14:52:41 [WARN] Fișierul pentru #124 lipsește și nu e publicat – îl refac.
+2026-12-25 14:52:41 [INFO] Generez: Tata bucătar (text, 231b25adb50d24d0)
+2026-12-25 14:53:14 [INFO] Video #127 gata: 2026-12-25_s0_text_231b25adb50d24d0.mp4 (21.8s, voce: fără voce (text + muzică), 33s de lucru)
+2026-12-25 14:53:14 [WARN] Fișierul pentru #125 lipsește și nu e publicat – îl refac.
+2026-12-25 14:53:14 [INFO] Generez: Nu sunt un vizitator (text, 00cdf599d6aa116f)
+2026-12-25 14:53:44 [INFO] Video #128 gata: 2026-12-25_s1_text_00cdf599d6aa116f.mp4 (20.3s, voce: fără voce (text + muzică), 31s de lucru)
+2026-12-25 14:53:44 [WARN] Fișierul pentru #126 lipsește și nu e publicat – îl refac.
+2026-12-25 14:53:45 [INFO] Generez: Din dor s-a născut o idee (text, 4f666d9ca6e9637f)
+2026-12-25 14:54:23 [INFO] Video #129 gata: 2026-12-25_s2_text_4f666d9ca6e9637f.mp4 (25.7s, voce: fără voce (text + muzică), 38s de lucru)
+2026-12-25 14:54:24 [INFO] #127 încărcat în Cloudinary.
+2026-12-25 14:54:24 [ERROR] #127 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 14:54:25 [INFO] #128 încărcat în Cloudinary.
+2026-12-25 14:54:25 [ERROR] #128 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 14:54:26 [INFO] #129 încărcat în Cloudinary.
+2026-12-25 14:54:26 [ERROR] #129 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-25 14:54:26 [INFO] Rulare terminată: 3 materiale pentru 2026-12-25.
