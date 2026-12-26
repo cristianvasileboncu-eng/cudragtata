@@ -764,3 +764,19 @@
 2026-12-26 12:01:00 [INFO] #113 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-26 12:01:00 [INFO] #114 șters din Cloudinary (economisim spațiul gratuit).
 2026-12-26 12:01:00 [INFO] Rulare terminată: 3 materiale pentru 2026-12-26.
+2026-12-26 14:10:30 [WARN] Fișierul pentru #130 lipsește și nu e publicat – îl refac.
+2026-12-26 14:10:31 [INFO] Generez: Promisiuni mici (text, 143379b8713a6892)
+2026-12-26 14:11:02 [INFO] Video #133 gata: 2026-12-26_s0_text_143379b8713a6892.mp4 (20.4s, voce: fără voce (text + muzică), 31s de lucru)
+2026-12-26 14:11:02 [WARN] Fișierul pentru #131 lipsește și nu e publicat – îl refac.
+2026-12-26 14:11:02 [INFO] Generez: Sărbători departe (text, f3a6a0ae9d39e35a)
+2026-12-26 14:11:35 [INFO] Video #134 gata: 2026-12-26_s1_text_f3a6a0ae9d39e35a.mp4 (21.7s, voce: fără voce (text + muzică), 33s de lucru)
+2026-12-26 14:11:35 [WARN] Fișierul pentru #132 lipsește și nu e publicat – îl refac.
+2026-12-26 14:11:35 [INFO] Generez: Ce rămâne (text, 6a07b0e1e740f97d)
+2026-12-26 14:12:08 [INFO] Video #135 gata: 2026-12-26_s2_text_6a07b0e1e740f97d.mp4 (22.1s, voce: fără voce (text + muzică), 33s de lucru)
+2026-12-26 14:12:09 [INFO] #133 încărcat în Cloudinary.
+2026-12-26 14:12:09 [ERROR] #133 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-26 14:12:10 [INFO] #134 încărcat în Cloudinary.
+2026-12-26 14:12:10 [ERROR] #134 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-26 14:12:14 [INFO] #135 încărcat în Cloudinary.
+2026-12-26 14:12:14 [ERROR] #135 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-26 14:12:14 [INFO] Rulare terminată: 3 materiale pentru 2026-12-26.
