@@ -26,6 +26,10 @@ jobs:
       CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # La o re-rulare, folosesc istoricul actual, nu commit-ul vechi al execuției.
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -60,6 +64,19 @@ jobs:
       - name: Generez și programez postările zilei
         run: python -m app.cli zi
 
+      - name: Copie de siguranță a istoricului
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: istoric-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            date/istoric.db
+            date/jurnal.log
+            date/canale.json
+            date/folosire_media.json
+          if-no-files-found: warn
+          retention-days: 7
+
       - name: Salvez istoricul (anti-dubluri)
         if: always()
         run: |
@@ -68,5 +85,6 @@ jobs:
           git add date/istoric.db date/jurnal.log date/canale.json date/folosire_media.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nimic nou."; exit 0; fi
           git commit -m "Istoric $(date +%F) [skip ci]"
-          git pull --rebase -q || true
-          git push
+          # Nu ignor conflictele SQLite; copia de siguranță rămâne disponibilă.
+          git pull --rebase -q origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"

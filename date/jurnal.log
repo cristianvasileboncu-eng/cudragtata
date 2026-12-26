@@ -780,3 +780,18 @@
 2026-12-26 14:12:14 [INFO] #135 încărcat în Cloudinary.
 2026-12-26 14:12:14 [ERROR] #135 eroare pe tiktok: HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
 2026-12-26 14:12:14 [INFO] Rulare terminată: 3 materiale pentru 2026-12-26.
+
+[RECUPERARE] Execuția #66, încercarea 2: Buffer a acceptat cele trei postări; în baza de date locală ID-urile 133–135 din această încercare au fost recuperate ca 136–138, separat de încercările eșuate inițiale. Metadatele neobservabile nu au fost inventate.
+2026-12-26 21:46:30 [INFO] Generez: Șosetele diferite (text, ac992c6b23119151)
+2026-12-26 21:46:57 [INFO] Video #133 gata: 2026-12-26_s0_text_ac992c6b23119151.mp4 (20.4s, voce: fără voce (text + muzică), 26s de lucru)
+2026-12-26 21:46:57 [INFO] Generez: Rolurile inversate (text, 6e917a152d0974ac)
+2026-12-26 21:47:23 [INFO] Video #134 gata: 2026-12-26_s1_text_6e917a152d0974ac.mp4 (20.7s, voce: fără voce (text + muzică), 26s de lucru)
+2026-12-26 21:47:23 [INFO] Generez: După apel (text, 147e3dee988cc98b)
+2026-12-26 21:47:53 [INFO] Video #135 gata: 2026-12-26_s2_text_147e3dee988cc98b.mp4 (23.5s, voce: fără voce (text + muzică), 30s de lucru)
+2026-12-26 21:47:54 [INFO] #133 încărcat în Cloudinary.
+2026-12-26 21:47:55 [INFO] #133 programat pe tiktok la 22:02 (Buffer 6b3027fbb240e18b871b5564).
+2026-12-26 21:47:57 [INFO] #134 încărcat în Cloudinary.
+2026-12-26 21:47:57 [INFO] #134 programat pe tiktok la 22:27 (Buffer 6b3027fd37f76de5f09f6a40).
+2026-12-26 21:47:59 [INFO] #135 încărcat în Cloudinary.
+2026-12-26 21:48:00 [INFO] #135 programat pe tiktok la 22:52 (Buffer 6b30280008ffecf39ea051b1).
+2026-12-26 21:48:00 [INFO] Rulare terminată: 3 materiale pentru 2026-12-26.
